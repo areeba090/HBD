@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f5">
+  <meta name="description" content="A little birthday surprise, made with love.">
+  <title>For Faizan ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to top">a little something <span>♡</span></a>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" title="Toggle soft sounds">♫ <span>sound off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><span class="sparkle">✦</span> DECEMBER 3 · A DAY FOR YOU <span class="sparkle">✦</span></div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="orbit orbit-a"></span><span class="orbit orbit-b"></span>
+        <div class="big-heart">♡</div><span class="mini-star star-a">✧</span><span class="mini-star star-b">✦</span>
+        <span class="tiny-heart heart-a">♥</span><span class="tiny-heart heart-b">♡</span>
+      </div>
+      <p class="small-intro">for my favourite birthday boy</p>
+      <h1>Happy Birthday,<br><em>Faizan.</em></h1>
+      <p class="hero-copy">A little birthday surprise, made with love.</p>
+      <a class="primary-btn" href="#letter">There's something for you <span>↓</span></a>
+      <div class="scroll-note">SCROLL A LITTLE, PLEASE</div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-kicker">01 · A NOTE FROM ME</div>
+      <div class="letter-card">
+        <div class="letter-top"><span>just for you</span><span>♡</span></div>
+        <div class="envelope-stamp">F</div>
+        <h2>A tiny letter,<br><em>with a lot of love.</em></h2>
+        <p class="letter-text">Today is about celebrating you — the person who makes ordinary moments feel a little more special. I hope this new year brings you the kind of happiness that stays, the kind of dreams that come true, and a hundred reasons to smile.</p>
+        <p class="letter-text">I may not have the perfect words for everything, but I hope you never forget how appreciated you are. Keep being wonderfully you.</p>
+        <p class="signature">With love, always <span>♡</span></p>
+      </div>
+    </section>
+
+    <section class="section buttons-section">
+      <div class="section-kicker">02 · A FEW IMPORTANT QUESTIONS</div>
+      <h2 class="section-title">Choose wisely, <em>birthday boy.</em></h2>
+      <p class="section-subtitle">There are absolutely no wrong answers. (Okay, maybe one.)</p>
+      <div class="question-grid">
+        <button class="question-card" data-message="Correct answer. You are, in fact, very loved. ♡"><span class="q-icon">♡</span><span>Do you know how special you are?</span><small>tap to find out</small></button>
+        <button class="question-card" data-message="I knew you'd smile. That was the whole plan. ☺"><span class="q-icon">☻</span><span>Are you smiling right now?</span><small>be honest</small></button>
+        <button class="question-card" data-message="Surprise! You just unlocked one extra hug. Sending it your way. 💌"><span class="q-icon">✧</span><span>Would you like one more surprise?</span><small>obviously, yes</small></button>
+      </div>
+      <div class="answer-pop" id="answerPop" role="status" aria-live="polite">Your answer will appear here ♡</div>
+    </section>
+
+    <section class="section reasons-section">
+      <div class="section-kicker">03 · LITTLE REMINDERS</div>
+      <h2 class="section-title">Things I hope <em>you remember.</em></h2>
+      <div class="reason-list">
+        <div><span>01</span><p>You deserve the good things you're working so hard for.</p><b>✦</b></div>
+        <div><span>02</span><p>Your smile is a pretty lovely thing. Keep sharing it.</p><b>♡</b></div>
+        <div><span>03</span><p>Even on your ordinary days, you matter more than you know.</p><b>✧</b></div>
+      </div>
+    </section>
+
+    <section class="section cake-section">
+      <div class="section-kicker">04 · MAKE A WISH</div>
+      <h2 class="section-title">One candle. <em>One big wish.</em></h2>
+      <p class="section-subtitle">Tap the candle to blow it out. Make your wish first! ✨</p>
+      <div class="cake-wrap">
+        <div class="flame" id="flame" aria-label="Candle flame"></div>
+        <div class="candle"><div class="wick"></div></div>
+        <div class="cake"><div class="icing"></div><div class="sprinkles">· · ˚ · · ˚ · ·</div></div>
+        <div class="plate"></div>
+      </div>
+      <button class="primary-btn wish-btn" id="wishBtn" type="button">I made a wish ✨</button>
+      <p class="wish-message" id="wishMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-sparkle">✦　♡　✦</div>
+      <p class="section-kicker">ONE LAST THING</p>
+      <h2>Here's to you,<br><em>Faizan.</em></h2>
+      <p>May this year be gentle with you, generous to you, and full of moments worth keeping. Happy birthday. ♡</p>
+      <div class="final-seal">made with<br><span>♥</span><br>love</div>
+      <a href="#home" class="back-link">back to the beginning ↑</a>
+    </section>
+  </main>
+  <footer>made with a little extra love · december 3 <span>♡</span></footer>
+
+  <div class="modal" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close" type="button">×</button>
+      <div class="modal-heart">♡</div>
+      <p class="section-kicker">A LITTLE SECRET</p>
+      <h2 id="modalTitle">You are someone's favourite person.</h2>
+      <p>And that someone made this whole little corner of the internet just to make you smile.</p>
+      <button class="primary-btn" id="modalOkay" type="button">That is very sweet ♡</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
